@@ -8,6 +8,7 @@ O endpoint retorna todos os usuários cadastrados
 ## Get by id
 
 Rota: http://localhost:3001/usuarios/{id} <br> 
+ID: {id do usuário} <br>
 O endpoint retorna o usuário cadastrado com base no id 
 
 ## Delete by id
@@ -17,15 +18,19 @@ O endpoint retorna o usuário cadastrado com base no id  <br>
 Next feature: <br> 
 Limitar o endpoint com um access token/ autenticação para garantir que o usuário fazendo a requisição tem as permissões necessárias para deletar um 
 usuário; 
+Teste:<br> 
+id_user: {id do usuário}<br> 
 
 ## Post
 Rota: "http://localhost:3001/usuarios/cadastrar"
 		
-Para testar: <br> 
-id_user: {id},<br> 
+Teste:<br> 
+id_user: {id do usuário},<br> 
 registration: {numero da matricula},<br> 
 password: {senha},<br> 
 email: {email}<br> 
 
 ## Path
 Rota: http://localhost:3001/usuarios/editar/{id} <br> 
+Teste:<br> 
+id: {id do usuário}<br> 
