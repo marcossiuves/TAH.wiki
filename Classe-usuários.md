@@ -2,7 +2,7 @@
 
 ## Get all
 
-Rota: http://localhost:3001/usuarios </br> 
+Rota: http://localhost:3001/usuarios <br> 
 O endpoint retorna todos os usuários cadastrados 
 
 ## Get by id
