@@ -25,15 +25,15 @@ id: {int - id da questão} <br>
 ## Post
 Rota: "http://localhost:3001/questaos/cadastrar"
 
-id_question: {int id da questão},
-statement: { string enunciado da questão },
-option_a: { string alternativa a },
-option_b: { string alternativa b },
-option_c: { string alternativa c },
-option_d: { string alternativa d },
-option_e: { string alternativa e },
-right_option: { aceita "a,b,c,d,e" },
-evaluated: { true or false - indica se a questão foi aprovada por um professor  }
+id_question: {int id da questão},<br>
+statement: { string enunciado da questão },<br>
+option_a: { string alternativa a },<br>
+option_b: { string alternativa b },<br>
+option_c: { string alternativa c },<br>
+option_d: { string alternativa d },<br>
+option_e: { string alternativa e },<br>
+right_option: { aceita "a,b,c,d,e" },<br>
+evaluated: { true or false - indica se a questão foi aprovada por um professor  }<br>
 
 ## Path
 Rota: http://localhost:3001/questaos/editar/{id} <br> 
