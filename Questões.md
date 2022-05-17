@@ -8,19 +8,19 @@ O endpoint retorna todos as questões cadastradas
 ## Get by id
 
 Rota: http://localhost:3001/questaos/{id} <br> 
-id: {id do usuário} <br>
+id: {int - id da questão} <br>
 O endpoint retorna a questão cadastrada com base no id 
 
 ## Delete by id
 Rota: http://localhost:3001/questaos/deletar/{id} <br> 
-
+id: {int - id da questão} <br>
 O endpoint deleta a questão cadastrada com base no id  <br> 
 Next feature: <br> 
 Limitar o endpoint com um access token/ autenticação para garantir que o usuário fazendo a requisição tem as permissões necessárias para deletar uma
 questão; 
 
 Teste:<br> 
-id: {id da questão}<br> 
+id: {int - id da questão} <br>
 
 ## Post
 Rota: "http://localhost:3001/questaos/cadastrar"
@@ -38,4 +38,4 @@ evaluated: { true or false - indica se a questão foi aprovada por um professor 
 ## Path
 Rota: http://localhost:3001/questaos/editar/{id} <br> 
 Teste:<br> 
-id: {id da questao}<br> 
+id: {int - id da questão} <br>
