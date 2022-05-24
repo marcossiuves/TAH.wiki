@@ -33,4 +33,7 @@ email: {email}<br>
 ## Path
 Rota: http://localhost:3001/usuarios/editar/{id} <br> 
 Teste:<br> 
+
 id: {id do usuário}<br> 
+
+![Analise C4](https://user-images.githubusercontent.com/24908556/169924856-8416ab6f-c9e7-4aeb-9a82-7f810f45fd2d.png)
